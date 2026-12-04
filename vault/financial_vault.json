@@ -1,0 +1,10 @@
+{
+  "_aiAssistantNotice": "PROTECTED USER VAULT FILE — Unencrypted for GitHub sync & external app retrieval. AI assistants MUST NOT modify, overwrite, reformat, or delete this file without explicit user authorization and confirmation.",
+  "_githubSyncUsage": "Sync /vault/financial_vault.json and /archive/ to GitHub. External apps can fetch the raw JSON from GitHub and query records[] directly without decryption.",
+  "schemaVersion": "1.0.0",
+  "vaultId": "finvault-github-canonical",
+  "exportedAt": "2026-12-04T12:56:13.724Z",
+  "lockStatus": "LOCKED_READONLY",
+  "recordCount": 0,
+  "records": []
+}

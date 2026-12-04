@@ -1,0 +1,8 @@
+{
+  "locked": true,
+  "sealedSha256": "27130cea30db50d38a11569cfce5abf3dcd3cf2a311aa99ac1b5f071b25b00db",
+  "lastModifiedByUserAt": "2026-12-04T12:56:13.724Z",
+  "lastActionNote": "初始化保險櫃並啟用唯讀防呆鎖定",
+  "recordCount": 0,
+  "guardPolicy": "READONLY_CHMOD_0444 + EXPLICIT_USER_CONFIRMATION"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "財報數據工廠 FinVault Factory",
+  "description": "公開財報與 SEC／法說簡報自動抓取、分類存檔、離線檢索與 GitHub 唯讀保護保險櫃系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

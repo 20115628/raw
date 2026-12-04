@@ -1,0 +1,129 @@
+# MercadoLibre 2026 Investor Presentations (Q1–Q3)
+
+Converted from official 2026 Q1–Q3 Investor Presentation PDFs into AI-readable Markdown (`slides.md`), structured JSON (`slides.json`), and rendered slide PNGs (`slides/slide_XX.png`).
+
+## Q1'26 Investor Presentation (`q1_2026/`)
+- Total slides: 35
+- Markdown: `q1_2026/slides.md`
+- JSON: `q1_2026/slides.json`
+- Slide PNGs: `q1_2026/slides/slide_01.png` .. `slide_35.png`
+- Slide Titles:
+  - Slide 1: INVESTOR
+  - Slide 2: First Quarter 2026  |  DISCLAIMERS
+  - Slide 3: First Quarter 2026  |  IR CONTENT
+  - Slide 4: First Quarter 2026
+  - Slide 5: First Quarter 2026  |  Agenda
+  - Slide 6: First Quarter 2026
+  - Slide 7: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 8: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 9: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 10: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 11: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 12: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 13: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 14: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 15: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 16: First Quarter 2026  |  1. Quarterly KPIs
+  - Slide 17: First Quarter 2026
+  - Slide 18: First Quarter 2026  |  2. Financial Metrics
+  - Slide 19: First Quarter 2026  |  2. Financial Metrics
+  - Slide 20: First Quarter 2026  |  2. Financial Metrics
+  - Slide 21: First Quarter 2026  |  2. Financial Metrics
+  - Slide 22: First Quarter 2026  |  2. Financial Metrics
+  - Slide 23: First Quarter 2026  |  2. Financial Metrics
+  - Slide 24: First Quarter 2026  |  2. Financial Metrics
+  - Slide 25: First Quarter 2026
+  - Slide 26: 3. Revenue &
+  - Slide 27: 3. Revenue &
+  - Slide 28: First Quarter 2026
+  - Slide 29: First Quarter 2026  |  APPENDIX
+  - Slide 30: First Quarter 2026  |  APPENDIX
+  - Slide 31: First Quarter 2026  |  APPENDIX
+  - Slide 32: First Quarter 2026  |  APPENDIX
+  - Slide 33: First Quarter 2026  |  APPENDIX
+  - Slide 34: First Quarter 2026  |  APPENDIX
+  - Slide 35: Investor Relations
+
+## Q2'26 Investor Presentation (`q2_2026/`)
+- Total slides: 34
+- Markdown: `q2_2026/slides.md`
+- JSON: `q2_2026/slides.json`
+- Slide PNGs: `q2_2026/slides/slide_01.png` .. `slide_34.png`
+- Slide Titles:
+  - Slide 1: INVESTOR
+  - Slide 2: Second Quarter 2026  |  DISCLAIMERS
+  - Slide 3: Second Quarter 2026  |  IR CONTENT
+  - Slide 4: Second Quarter 2026  |  IR CONTENT
+  - Slide 5: Second Quarter 2026
+  - Slide 6: Second Quarter 2026
+  - Slide 7: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 8: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 9: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 10: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 11: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 12: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 13: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 14: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 15: Second Quarter 2026  |  1. Quarterly KPIs
+  - Slide 16: Second Quarter 2026
+  - Slide 17: Second Quarter 2026  |  2. Financial Metrics
+  - Slide 18: Second Quarter 2026  |  2. Financial Metrics
+  - Slide 19: Second Quarter 2026  |  2. Financial Metrics
+  - Slide 20: Second Quarter 2026  |  2. Financial Metrics
+  - Slide 21: Second Quarter 2026  |  2. Financial Metrics
+  - Slide 22: Second Quarter 2026  |  2. Financial Metrics
+  - Slide 23: Second Quarter 2026  |  2. Financial Metrics
+  - Slide 24: Second Quarter 2026
+  - Slide 25: 3. Revenue &
+  - Slide 26: 3. Revenue &
+  - Slide 27: Second Quarter 2026
+  - Slide 28: Second Quarter 2026  |  APPENDIX
+  - Slide 29: Second Quarter 2026  |  APPENDIX
+  - Slide 30: Second Quarter 2026  |  APPENDIX
+  - Slide 31: Second Quarter 2026  |  APPENDIX
+  - Slide 32: Second Quarter 2026  |  APPENDIX
+  - Slide 33: Second Quarter 2026  |  APPENDIX
+  - Slide 34: Investor Relations
+
+## Q3'26 Investor Presentation (`q3_2026/`)
+- Total slides: 36
+- Markdown: `q3_2026/slides.md`
+- JSON: `q3_2026/slides.json`
+- Slide PNGs: `q3_2026/slides/slide_01.png` .. `slide_36.png`
+- Slide Titles:
+  - Slide 1: INVESTOR
+  - Slide 2: Third Quarter 2026  |  DISCLAIMERS
+  - Slide 3: Third Quarter 2026  |  IR CONTENT
+  - Slide 4: Third Quarter 2026  |  IR CONTENT
+  - Slide 5: Third Quarter 2026
+  - Slide 6: Third Quarter 2026
+  - Slide 7: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 8: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 9: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 10: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 11: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 12: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 13: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 14: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 15: Third Quarter 2026  |  1. Quarterly KPIs
+  - Slide 16: Third Quarter 2026
+  - Slide 17: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 18: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 19: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 20: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 21: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 22: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 23: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 24: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 25: Third Quarter 2026  |  2. Financial Metrics
+  - Slide 26: Third Quarter 2026
+  - Slide 27: 3. Revenue &
+  - Slide 28: 3. Revenue &
+  - Slide 29: Third Quarter 2026
+  - Slide 30: Third Quarter 2026  |  APPENDIX
+  - Slide 31: Third Quarter 2026  |  APPENDIX
+  - Slide 32: Third Quarter 2026  |  APPENDIX
+  - Slide 33: Third Quarter 2026  |  APPENDIX
+  - Slide 34: Third Quarter 2026  |  APPENDIX
+  - Slide 35: Third Quarter 2026  |  APPENDIX
+  - Slide 36: Investor Relations
